@@ -1,22 +1,29 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" width="100%" alt="Saurabh Raj — Applied machine learning and optimization. Python, PyTorch, Streamlit and Gemini.">
+  <img src="./dark.svg" width="100%" alt="Saurabh Raj — Applied machine learning and optimization. Python, PyTorch, FastAPI and Gemini.">
 </picture>
 
 ## Hi, I’m Saurabh Raj
 
-I build tools that help people make decisions under constraints. My projects explore questions like how long a shuttle should wait for a delayed train and how to plan a group trip when everyone has a different budget.
+I build machine learning tools for everyday tasks, from recording a shop’s credit sales to choosing which speaker to follow in a crowded room.
+
+### Featured project · [OKCredit — ShopSathi AI](https://github.com/SaurabhRaj-110/Ok-Credit)
+
+A shopkeeper can say *“Suresh ka 500 udhaar likh do”* to record ₹500 of credit for Suresh. For a full page of transactions, they can photograph a handwritten ledger instead.
+
+I built ShopSathi AI with [Saloni0908](https://github.com/Saloni0908) for kirana shop owners. It turns spoken Hinglish and handwritten entries into digital records, tracks balances and prepares WhatsApp payment reminders.
+
+**Built with** Python, FastAPI, JavaScript, Groq and Gemini.
 
 ### Selected projects
 
-| Project | How it works |
+| Project | What it does |
 | --- | --- |
-| [FogBridge](https://github.com/SaurabhRaj-110/FogBridge) | Compares shuttle departure times and shows dispatchers which passengers can still make each pickup. |
-| [AI Trip Planner](https://github.com/SaurabhRaj-110/AI-Trip-Planner-Agent) | Pairs Gemini with a local Python solver to replan itineraries around changes in weather, time and budget. |
+| [FocusEar](https://github.com/SaurabhRaj-110/FocusEar) | [Try the interactive prototype](https://saurabhraj-110.github.io/FocusEar/) to select a speaker by tapping a face in the camera view. The prototype demonstrates the interface without separating live audio. |
+| [FogBridge](https://github.com/SaurabhRaj-110/FogBridge) | Compares shuttle departure times and shows dispatchers which passengers can still make each pickup. [Try the demo](https://fogbridge-winter-2026.publicfreesia64.chatgpt.site/). |
 | [Deep Compression MLP](https://github.com/SaurabhRaj-110/Deep-Compression-MLP) | Combines pruning, quantization and Huffman coding to shrink a PyTorch digit classifier trained on MNIST. |
-| [RetailPulse](https://github.com/SaurabhRaj-110/RetailPulse) | Forecasts demand by store and product, estimates churn risk and suggests inventory actions. |
 
-### Try FogBridge
+### Research idea · [PINN Small World](https://github.com/SaurabhRaj-110/PINN-Small_World)
 
-[Open the demo](https://fogbridge-winter-2026.publicfreesia64.chatgpt.site/) and add 15 minutes to the Delhi train’s arrival time. The recommended shuttle leaves **six minutes earlier**. Compare the passenger lists to see who can still make the connection.
+**Can physics-informed constraints help a graph neural network generalize on small-world networks?** I’m exploring this question by comparing a baseline graph convolutional network with models that incorporate physical constraints and small-world connectivity.
