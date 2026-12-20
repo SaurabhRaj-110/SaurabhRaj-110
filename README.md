@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" width="100%" alt="Saurabh Raj — Applied machine learning and optimization. Python, PyTorch, FastAPI and Gemini.">
+  <img src="./dark.svg" width="100%" alt="Saurabh Raj — Applied AI ML and optimization systems. Python, PyTorch, FastAPI and Gen AI.">
 </picture>
 
 ## Hi, I’m Saurabh Raj
